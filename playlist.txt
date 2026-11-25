@@ -3,3 +3,5 @@
 3.california
 4.dracula
 5.thriller
+6.una cerveza
+7.categoria 5
